@@ -64,6 +64,8 @@ If you want a carbonated kombucha, consider bottling it and adding some more sug
 
 ## Brew notes
 
+**2026-10-30**: Well, it's all gone tits up. It got too cold in the basement and the ferment got sluggish - one molded, the other was somehow contaminated by a fruitfly. Another attempt will be made using Healthade Kombucha because the Baba's Bucha left a lot of weird scum on the bottom of the jar. Aside from these issues, the pellicle was good, I guess it just didn't acidify fast enough. Next attempt will be in the full 2 gallon jar, but with a heating mat and scaling it up slowly, i.e. equal parts kombucha and tea then let ferment, them add more tea then let ferment, etc. It'll also be upstairs where I can keep an eye on it.
+
 **2026-09-29**: Very thin pellicle formed and it's trapping carbonation - ambient temp is approximately 70F (plus or minus 5 dependiing on time of day). It's moving a little faster than I expected, but Baba's Bucha is _strong_. When I cracked the bottle it looked like champagne.
 
 **2026-09-27**: Used a bottle of Baba's Bucha to start two half gallon mason jugs of kombucha, half a bottle in each. This was just above the 9:1 ratio needed and tea / water / sugar ratios were as described above.
