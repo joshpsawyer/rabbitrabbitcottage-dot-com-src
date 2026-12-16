@@ -1,13 +1,12 @@
 ---
-jdid: 41.00
 title: Herbaceous Perennials
 subtitle: they just keep coming back
 ---
 
 ## Plants grown here
 
-- [Monarda Fistulosa (Wild Bergamot) ........... 41.11](../41.11_monarda_fistulosa_(wild_bergamot)/index.md)
-- [Liatris (Blazing star, Gayfeather, Devil's Bite) ................. 41.12](../41.12_liatris_gayfeather_blazing_star/index.md)
+- [Monarda Fistulosa (Wild Bergamot)](monarda_fistulosa_(wild_bergamot)/index.md)
+- [Liatris (Blazing star, Gayfeather, Devil's Bite)](liatris_gayfeather_blazing_star/index.md)
 - [Solidago spp. (S. odora, s. flexicaulis, etc.)]()
 - [Eutrochium purpureum (Joe-Pye weed)]()
 - [Silphium perfoliatum (Cupplant)]()
