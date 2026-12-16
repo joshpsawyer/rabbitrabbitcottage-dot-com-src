@@ -7,6 +7,6 @@ description: A collection of drink recipes
 
 <div id="toc">
 
-- [Kombucha](../37.11_kombucha/index.md)
+- [Kombucha](kombucha.md)
 
 </div>

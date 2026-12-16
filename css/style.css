@@ -113,17 +113,49 @@ h6 {
   line-height: 1.1;
 }
 
+#toc {
+}
+
 #toc ul {
   width: max-content;
   margin: 2rem auto;
   padding-left: 0;
   font-size: 1.5em;
+  counter-reset: toc;
+  min-width: 35rem;
 }
 
 #toc ul li {
   font-style: italic;
   list-style-type: none;
   margin-bottom: 2rem;
+  counter-increment: toc;
+display: flex;
+  align-items: baseline;
+  /* margin-bottom: 0.45rem; */
+}
+
+#toc ul li a {
+  order: 1;
+}
+
+
+/* #toc ul li::before {
+  content: counter(toc, decimal-leading-zero);
+  order: 3;
+  font-variant-numeric: tabular-nums;
+} */
+
+#toc ul li .meta {
+  order: 3;
+}
+#toc ul li::after {
+  content: "";
+  flex: 1;
+  border-bottom: 4px dotted currentColor;
+  margin: 0 0.6rem;
+  order: 2;
+  opacity: 0.8;
 }
 
 #toc ul li a {

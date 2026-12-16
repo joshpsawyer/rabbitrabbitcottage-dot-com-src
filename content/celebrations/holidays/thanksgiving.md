@@ -94,6 +94,22 @@ Tuesday:
 	Pie crust
 	Filling - during school or after
 
+## 2022
+
+- Cinnamon rolls + orange rolls in the morning
+	- You *can* make no knead brioche
+	- Refrigerate it for next year
+	- Marmalade instead of zest
+- Just us, but MM + OO + GPA for Parade
+- Watch the Parade
+- Field Roast
+- Nora cooks pumpkin pie
+- Herb stuffing adapted from BAppetite
+- Cashew thickened Mashed Potatoes
+- Almost green bean casserole for Minimalist Bakery but bad mushrooms
+- Fire after with smores
+- Next year with lights and greenhouse and garden etc - extra fun
+
 ## 2020 - The Pandemic Thanksgiving
 
 - Small meal at Josh's parents. The food included:

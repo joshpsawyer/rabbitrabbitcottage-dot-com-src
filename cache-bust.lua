@@ -34,7 +34,7 @@ function Meta(meta)
       -- Convert Windows backslashes to web forward slashes
       local clean_path = path:gsub("\\", "/")
       local cache_busted = clean_path .. "?v=" .. hash
-      print("--> [DEBUG] Transformed CSS path: " .. cache_busted)
+      -- print("--> [DEBUG] Transformed CSS path: " .. cache_busted)
       table.insert(new_css_list, cache_busted)
     end
 

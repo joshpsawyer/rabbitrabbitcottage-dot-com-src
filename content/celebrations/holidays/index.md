@@ -4,4 +4,4 @@ title: Holidays
 subtitle: the standard holidays
 ---
 
-- [Thanksgiving](../61.11_thanksgiving/index.md)
+- [Thanksgiving](thanksgiving.md)

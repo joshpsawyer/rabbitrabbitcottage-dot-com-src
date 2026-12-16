@@ -7,16 +7,16 @@
   <meta name="robots" content="noai" />
   <meta property="og:type" content="website">
 $if(title)$
-  <meta property="og:title" content="$title$ | The LIFE of RABBIT COTTAGE">
+  <meta property="og:title" content="$title$ | The RABBIT COTTAGE guide">
 $else$
-  <meta property="og:title" content="The LIFE of RABBIT COTTAGE">  
+  <meta property="og:title" content="The RABBIT COTTAGE guide">  
 $endif$
 $if(description)$
   <meta name="description" content="$description$">
   <meta property="og:description" content="$description$">
 $else$
-  <meta name="description" content="NOTES about life from an oldish house in a smallish New England town">
-  <meta property="og:description" content="NOTES about life from an oldish house in a smallish New England town">
+  <meta name="description" content="or fieldnotes from the family that lived in Rabbit Cottage in a small New England Village">
+  <meta property="og:description" content="or fieldnotes from the family that lived in Rabbit Cottage in a small New England Village">
 $endif$
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,16 +24,15 @@ $endif$
   $for(css)$
   <link rel="stylesheet" href="$css$">
   $endfor$
-<title>$if(title)$ $title$ | The LIFE of RABBIT COTTAGE $else$ The LIFE of RABBIT COTTAGE $endif$</title>
+<title>$if(title)$ $title$ | The RABBIT COTTAGE guide $else$ The RABBIT COTTAGE guide $endif$</title>
 </head>
 <body>
   <div class="color-scheme-wrapper">
     <div id="nav-wrapper">
-      <div id="site-logo-text"><a href="/">The LIFE of RABBIT COTTAGE</a></div>
+      <div id="site-logo-text"><a href="/">The RABBIT COTTAGE guide</a></div>
     </div>
     <div id="main-wrapper">
       <main>
-        $if(formatted_id)$<div id="jdid">$formatted_id$</div>$endif$
         $if(title)$<h1 id="title">$title$</h1>$endif$
         $if(subtitle)$<div id="subtitle">$subtitle$</div>$endif$
         $body$
@@ -42,7 +41,7 @@ $endif$
 
     <div id="footer-wrapper">
       <footer>
-        <a href="/00-09_rabbit_cottage_website/02_rabbit_cottage_documentation/02.01_about_the_website/">
+        <a href="/about.html">
           &#8280;
         </a>
       </footer>
