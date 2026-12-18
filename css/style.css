@@ -1,5 +1,5 @@
 :root {
-  --site-width: 45rem;
+  --site-width: 40rem;
 }
 
 body {
@@ -120,9 +120,10 @@ h6 {
   width: max-content;
   margin: 2rem auto;
   padding-left: 0;
-  font-size: 1.5em;
+  /* font-size: 1.5em; */
   counter-reset: toc;
-  min-width: 35rem;
+  min-width: var(--site-width);
+  font-weight: 500;
 }
 
 #toc ul li {
@@ -152,7 +153,7 @@ display: flex;
 #toc ul li::after {
   content: "";
   flex: 1;
-  border-bottom: 4px dotted currentColor;
+  border-bottom: 3px dotted currentColor;
   margin: 0 0.6rem;
   order: 2;
   opacity: 0.8;
@@ -191,4 +192,14 @@ table, th, td {
 
 table td, table th {
   padding: 0.5rem;
+}
+
+figure {
+  padding: 0;
+  margin: 0;
+}
+
+figcaption {
+  font-style: italic;
+  font-size: 1rem;
 }
