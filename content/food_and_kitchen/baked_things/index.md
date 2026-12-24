@@ -9,6 +9,8 @@ description: Index of recipes that are primarily baked
 - [Sandwich Bread](sandwich_bread/index.md)
 - [Focaccia](focaccia/index.md)
 
+## Pastry
+- [Sweet Rolls (Cinnamon, Orange, Fennel, Cardamom)](sweet_rolls.md)
 
 ## Cookies
 

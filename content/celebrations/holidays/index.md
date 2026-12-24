@@ -5,3 +5,4 @@ subtitle: the standard holidays
 ---
 
 - [Thanksgiving](thanksgiving.md)
+- [Christmas](christmas.md)

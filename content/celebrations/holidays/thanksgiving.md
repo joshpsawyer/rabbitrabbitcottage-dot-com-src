@@ -1,5 +1,4 @@
 ---
-jdid: 61.11
 title: Thanksgiving
 subtitle: gobble gobble 
 description: thanksgiving notes and practices
