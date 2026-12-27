@@ -42,18 +42,18 @@ Seitan Wellington's mostly an assembly job, and everything can be made ahead!
 
 ### Directions
 
-0. Preheat oven to 400 degrees F.
-1. Roll one piece of the puff pastry out to 1/4 inch.
-2. Arrange the first layer of seitan, 2 pieces by 3 pieces, keeping them together.
-3. Smear the top of the seitan with mustard, then layer 1/3 of the mushrooms on top, smushing it between the layers to fill gaps - you want a solid, continous block of setain and mushrooms.
-4. Repeat for two more layers, until all the seitan's used up. On the final layer, fill in any voids with the mushrooms, and then top with the remaining mushrooms.
-5. Roll out the other piece of rough puff larger than the bottom, because it will need to drape across the top of the entire thing. Smooth it over and eliminate any air bubbles.
-6. Using a sharp paring knife, cut the two pastry sheets so they meet half an inch to an inch away from the "meat" of the wellington. Set the removed pastry aside.
-7. Crimp it somehow - I've tried do the pierogi roll but I can't figure it out yet.
-8. Brush the entire thing with the egg or milk wash.
-9. Using just the weight of the knife, criss cross the top of the pastry in a diamond pattern.
-10. Bake until golden and beautiful, 25-30 minutes. The wellington and mushroom are already cooked, so all they need to do is get warm again, and the pastry's the only new thing getting cooked.
-11. While baking, cut up your left over pastry into bite sized pieces and egg wash them, too!
-12. Bake them as well! They're great!
+1. Preheat oven to 400 degrees F.
+2. Roll one piece of the puff pastry out to 1/4 inch.
+3. Arrange the first layer of seitan, 2 pieces by 4 pieces, keeping them together.
+4. Smear the top of the seitan with mustard, then layer 1/3 of the mushrooms on top, smushing it between the layers to fill gaps - you want a solid, continous block of setain and mushrooms.
+5. Repeat, until you have two pieces of seitan left. On the final layer, fill in any voids with the mushrooms, and then top with the remaining mushrooms and the seitan, in the middle (kind of like a pyramid). You want the shape to be sort of like a round log, it looks best
+6. Roll out the other piece of rough puff larger than the bottom, because it will need to drape across the top of the entire thing. Smooth it over and eliminate any air bubbles.
+7. Using a sharp paring knife, cut the two pastry sheets so they meet half an inch to an inch away from the "meat" of the wellington. Set the removed pastry aside.
+8. Crimp it somehow - I've tried do the pierogi roll but I can't figure it out yet.
+9. Brush the entire thing with the egg or milk wash.
+10. Using just the weight of the knife, criss cross the top of the pastry in a diamond pattern.
+11. Bake until golden and beautiful, 25-30 minutes. The wellington and mushroom are already cooked, so all they need to do is get warm again, and the pastry's the only new thing getting cooked.
+12. While baking, cut up your left over pastry into bite sized pieces and egg wash them, too!
+13. Bake them as well! They're great!
 
 If you've made it ahead of time, warm it back up in the oven at 350F, covered in foil. Once it's hot (probe it with an instant read thermometer), uwrap the foil to crisp the crust back up.
