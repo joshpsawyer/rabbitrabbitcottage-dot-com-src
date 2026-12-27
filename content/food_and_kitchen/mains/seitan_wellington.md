@@ -5,6 +5,8 @@ subtitle: The most exciting holiday dish I make, hands down
 
 Seitan Wellington's mostly an assembly job, and everything can be made ahead!
 
+![The star of any holiday meal - a wellington!](img/seitan_wellington_01.png)
+
 ## Mushroom Duxelles
 
 ### Ingredients
