@@ -203,3 +203,11 @@ figcaption {
   font-style: italic;
   font-size: 1rem;
 }
+
+@media print {
+  /* All your print styles go here */
+  #nav-wrapper,
+  #footer-wrapper {
+    display: none !important;
+  }
+}

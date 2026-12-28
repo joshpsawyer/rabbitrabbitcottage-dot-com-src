@@ -3,9 +3,9 @@ title: Candied citrus peel
 subtitle: I have to make a lot becaue the kids steal it
 ---
 
-This is a loosey-goosey recipe - as long as the citrus peel is totally submerged in the syrup, it works (so far). I try to save the peel from really nice oranges - specifically the kishus or satsumas from the Georgia Peach Truck that are available in early December. Every orange we eat, I slice the peel into 1/4" slices and put it into a ziplock bag in the freezer until I have "enough" to make the candied peel.s
+This is a loosey-goosey recipe - as long as the citrus peel is totally submerged in the syrup, it works (so far). I try to save the peel from really nice oranges - specifically the kishus or satsumas from the Georgia Peach Truck that are available in early December. Every orange we eat, I slice the peel into 1/4" slices and put it into a ziplock bag in the freezer until I have "enough" to make the candied peel.
 
-Making a small batch is a lot eaier than making a big patch, because the peel needs a bit of space on a drying rack to dry out. I've made several cups at once and while the flavor was great they never really got candy-ish because they couldnt' dry. I got bored waiting and just froze them like that.
+Making a small batch is a lot easier than making a big batch, because the peel needs a bit of space on a drying rack to dry out. I've made several cups at once and while the flavor was great they never really got candy-ish because they couldn't dry. I got bored waiting and just froze them like that.
 
 ## Ingredients
 
@@ -24,7 +24,7 @@ Making a small batch is a lot eaier than making a big patch, because the peel ne
 7. Add the peel, and simmer for at least 45 minutes, but in my experience it's like 75 minutes, until the peel is translucent and the syrup is syrupy. Some recipes say the syrup's at the 'soft ball stage' at ~235F on an instant read thermometer.
 8. Using a slotted spoon, transfer the peel to a drying rack sitting in a sheet pan to drain. Unclump the peel - try to give each piece a bit of space.
 9. Once they're cool enough to handle and a lot of the syrup has drained, you can toss them in sugar to coat and let them finish drying. I make these primarily to use in mince pie filling, and the extra sugar is simply not necessary - but if you want to just eat them or use them to top desserts, the sugar's nice. Maybe toss half of them?
-10. After they're dry, I freeze them on a sheet pan, then stick them in a ziplock bag. They last forever this way. Sugar's hydrophilic and will pull moisture out of the air and get sticky in it's humid, so this will prevent that.
+10. After they're dry, I freeze them on a sheet pan, then stick them in a ziplock bag. They last forever this way. Sugar's hydrophilic and will pull moisture out of the air and get sticky if it's humid, so this will prevent that.
 
 
 ## References
