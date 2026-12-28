@@ -15,5 +15,6 @@ description: Index of recipes that are primarily baked
 ## Cookies
 
 ## Pies
+- [Mince pies](mince_pies.md)
 
 ## Cakes
